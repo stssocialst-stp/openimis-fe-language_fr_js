@@ -3145,5 +3145,7 @@
     "product.ageMinimal": "Âge minimum",
     "product.ageMaximal": "Âge maximum",
     "socialProtection.benefitPlan.benefitPlanBeneficiaries.upload.alert.header.invalid_format": "Format de fichier non valide !",
-    "socialProtection.benefitPlan.benefitPlanBeneficiaries.upload.alert.message.invalid_format": "Veuillez télécharger un fichier CSV ou Excel valide !"
+    "socialProtection.benefitPlan.benefitPlanBeneficiaries.upload.alert.message.invalid_format": "Veuillez télécharger un fichier CSV ou Excel valide !",
+    "core.mutation.toast.success": "terminé avec succès",
+    "core.mutation.toast.error": "l'opération a échoué"
 }
