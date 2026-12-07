@@ -2863,7 +2863,7 @@
   "socialProtection.benefitPlan.userUpdated": "Utilisateur mis à jour",
   "socialProtection.benefitPlan.version": "Version",
   "socialProtection.benefitPlan.dateUpdated": "Date de mise à jour",
-  "socialProtection.benefitPlan.searcherResultsTitleHistory": "{benefitPlansHistoryTotalCount} Dossiers historiques trouvés",
+  "socialProtection.benefitPlan.searcherResultsTitleHistory": "{benefitPlansHistoryTotalCount} Enregistrements historiques trouvés",
   "socialProtection.benefitPlan.benefitPlanSchema.label": "Schéma de régime de prestations",
   "socialProtection.benefitPlan.schema.showSchema": "Afficher le schéma",
   "socialProtection.benefitPlanTasks.label": "Tâches",
@@ -3178,5 +3178,8 @@
   "home.recent.title": "Activité Récente",
   "home.recent.empty": "Aucune activité récente enregistrée.",
   "home.chart.title": "Évolution Mensuelle des Paiements",
-  "core.action.view": "Visualiser"
+  "core.action.view": "Visualiser",
+  "core.form.save": "Enregistrer",
+  "core.form.cancel": "Annuler",
+  "core.form.unsavedChanges": "Modifications non enregistrées"
 }
