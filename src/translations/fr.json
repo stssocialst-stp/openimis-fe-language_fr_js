@@ -3177,5 +3177,6 @@
   "home.tasks.empty": "Aucune tâche en attente pour le moment.",
   "home.recent.title": "Activité Récente",
   "home.recent.empty": "Aucune activité récente enregistrée.",
-  "home.chart.title": "Évolution Mensuelle des Paiements"
+  "home.chart.title": "Évolution Mensuelle des Paiements",
+  "core.action.view": "Visualiser"
 }
